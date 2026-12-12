@@ -1,7 +1,7 @@
 package heaps;
 import java.util.*;
 
-public class heap {
+public class minimumTotalTime {
 
 }
 
