@@ -1,6 +1,7 @@
 package arrays;
 
 public class searchInRotatedArray {
+    //Leetcoed #33 search in rotated sorted array 
    class Solution {
     public int search(int[] nums, int target) {
         // Search from low to high, including both endpoints.
@@ -35,8 +36,7 @@ public class searchInRotatedArray {
             }
         }
 
-        // The search range is empty, so the target is absent.
         return -1;
     }
-}
+    }
 }
