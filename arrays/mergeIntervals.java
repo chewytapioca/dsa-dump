@@ -9,7 +9,9 @@ class Solution {
             return intervals;
         }
 
-        // Sort intervals by their start times.
+        // Sort intervals by their start times. 
+        // lambda expression is used to compare the
+        //  first element of each interval.
         Arrays.sort(intervals, (first, second) -> Integer.compare(first[0], second[0]));
 
         int currentStart = intervals[0][0];
