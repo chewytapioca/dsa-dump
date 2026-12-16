@@ -1,7 +1,8 @@
 package binaryTrees;
 
 import javax.swing.tree.TreeNode;
-
+//Leetcode #104 max depth of binary tree 
+// treenode class  
 public class maxDepth {
     class Solution {
     public int maxDepth(TreeNode root) {
@@ -12,5 +13,20 @@ public class maxDepth {
         int right = maxDepth(root.right); 
         return Math.max(left, right) + 1;  
     }
-}
+class TreeNode {
+        int val;
+        TreeNode left;
+        TreeNode right;
+        TreeNode() {
+        }
+        TreeNode(int val) { 
+            this.val = val; 
+        }
+        TreeNode(int val, TreeNode left, TreeNode right) {
+            this.val = val;
+            this.left = left;
+            this.right = right;
+        }
+    }
+} 
 }
