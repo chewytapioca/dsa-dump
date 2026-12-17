@@ -1,56 +1,36 @@
-package graphs;
-
-import java.util.*;
-
-public class numberOfIslands {
+class Solution {
     public int numIslands(char[][] grid) {
-        int islands = 0; 
-        Set<Integer> visited = new HashSet<>(); 
-        int cols = grid[0].length;
-        for(int row = 0; row < grid.length; row++) {
-            for(int col = 0; col < grid[0].length;col++) {
-               int cell = row * cols + col ;
-               if(grid[row][col] == '1' && !visited.contains(cell)) {
-                islands++; 
-                bfs(grid, row, col, visited); 
-               }
-            }
+        if(grid == null || grid.length == 0 || grid[0].length == 0){
+            return 0;
         }
-        return islands; 
-    }
-    
-    private void bfs(char[][] grid, int startRow, int startCol, Set<Integer> visited) {
-        int rows = grid.length;
-        int cols = grid[0].length;
-        Queue<Integer> queue = new LinkedList<>();
 
-        int start = startRow * cols + startCol;
-        visited.add(start);
-        queue.add(start);
+        int m = grid.length;
+        int n = grid[0].length;
+        int count = 0;
 
-        int[][] neighbors = {{0, 1}, {1, 0}, {0, -1}, {-1, 0}};
-
-        while (!queue.isEmpty()) {
-            int cell = queue.remove();
-            int row = cell / cols;
-            int col = cell % cols;
-
-            for (int[] neighbor : neighbors) {
-                int nextRow = row + neighbor[0];
-                int nextCol = col + neighbor[1];
-
-                if (nextRow >= 0 && nextRow < rows
-                        && nextCol >= 0 && nextCol < cols) {
-                    int nextCell = nextRow * cols + nextCol;
-
-                    if (grid[nextRow][nextCol] == '1' && !visited.contains(nextCell)) {
-                        visited.add(nextCell);
-                        queue.add(nextCell);
-                    }
+        for(int i = 0; i < m; i++){
+            for(int j = 0; j < n; j++){
+                if(grid[i][j] == '1'){
+                    count++;
+                    dfs(grid, i, j);
                 }
             }
         }
+        
+        return count;
     }
 
+    private void dfs(char[][] grid, int i, int j){
+        if(i < 0 || j < 0 || i >= grid.length || 
+           j >= grid[0].length || grid[i][j] != '1'){
+            return;
+        }
 
+        grid[i][j] = '0';
+
+        dfs(grid, i + 1, j);
+        dfs(grid, i - 1, j);
+        dfs(grid, i, j + 1);
+        dfs(grid, i, j - 1);
+    }
 }
