@@ -18,5 +18,5 @@ class Solution {
             seen.put(nums[i], i);  
         }
         return new int[]{};
-    }   
+    }    // time complexity = O(n), Space complexity = O(n); 
 }

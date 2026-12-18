@@ -34,4 +34,4 @@ class Solution {
         return sum; 
     }
        
-}
+} // time complexity = O(log n), Space complexity = O(1); 

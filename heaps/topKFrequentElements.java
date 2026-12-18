@@ -24,7 +24,7 @@ public class topKFrequentElements {
 
             }
         return result;
-    }
+    } // time complexity = O(n log k), Space complexity = O(n + k); 
 }
 }
 

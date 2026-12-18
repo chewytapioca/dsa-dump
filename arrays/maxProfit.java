@@ -39,6 +39,7 @@ public class maxProfit {
        return maxProfit;
         
        // This is worst case O(n)
+       // time complexity = O(n), Space complexity = O(1); 
     }
 
    

@@ -24,6 +24,6 @@ public class lengthOfLongestSubstring {
         }
 
         return longest;
-    }
+    } // time complexity = O(n), Space complexity = O(min(n, m)) where n is the length of the string and m is the size of the character set. 
     }
 }

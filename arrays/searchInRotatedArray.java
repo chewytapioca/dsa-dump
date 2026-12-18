@@ -1,7 +1,7 @@
 package arrays;
 
 public class searchInRotatedArray {
-    //Leetcoed #33 search in rotated sorted array 
+    //Leetcoed #33 search in rotated sorted array Binary search use bianry search 
    class Solution {
     public int search(int[] nums, int target) {
         // Search from low to high, including both endpoints.
@@ -38,5 +38,5 @@ public class searchInRotatedArray {
 
         return -1;
     }
-    }
+    }// O log n time complexity, O 1 space complexity
 }

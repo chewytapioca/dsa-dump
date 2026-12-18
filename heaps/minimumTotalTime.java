@@ -26,5 +26,5 @@ class Solution {
         int[] belt = {-3, 5};
         int[] storage = {2, -4, 1};
         System.out.println(minTotalTime(belt, storage)); // 16
-    }
+    } // time complexity = O(n log n), Space complexity = O(n); 
 }

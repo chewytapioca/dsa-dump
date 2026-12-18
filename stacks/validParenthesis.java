@@ -22,7 +22,7 @@ public class validParenthesis {
         }
         return stack.isEmpty();
     }
-
+// time complexity = O(n), Space complexity = O(n); 
 
 }
 

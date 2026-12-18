@@ -37,3 +37,4 @@ class Solution {
         dfs(grid, i, j - 1); // left 
     }
 }
+// Time complexity = O(n), Space complexity = O(n); 
