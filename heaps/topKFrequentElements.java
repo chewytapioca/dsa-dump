@@ -1,7 +1,7 @@
 package heaps;
 
 import java.util.*;
-
+//Leetcode 347 : top K frequent elements 
 public class topKFrequentElements {
     class Solution {
         public int[] topKFrequent(int[] nums, int k) {
@@ -14,7 +14,7 @@ public class topKFrequentElements {
             for(int i = 0; i < nums.length; i++) {
                 map.put(nums[i], map.getOrDefault(nums[i], 0) + 1);
             }
-        
+            // only keep K most frequent 
             for(int key : map.keySet()) {
                 heap.add(key);
                 if(heap.size() > k) {
