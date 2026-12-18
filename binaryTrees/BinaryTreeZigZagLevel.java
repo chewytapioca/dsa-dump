@@ -1,10 +1,10 @@
+package binaryTrees;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.LinkedList;
 import java.util.List;
 import java.util.Queue;
-
-import javax.swing.tree.TreeNode;
+// Binary Tree and BFS (check every neighbor); 
 
 public class BinaryTreeZigZagLevel {
 

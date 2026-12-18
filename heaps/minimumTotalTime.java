@@ -9,15 +9,15 @@ class Solution {
     public static long minTotalTime(int[] belt, int[] storage) {
         PriorityQueue<Long> heap = new PriorityQueue<>();
         for (int p : belt) {
-            heap.offer(Math.abs((long) p));   // only distance from 0 matters
+            heap.add(Math.abs((long) p));   // only distance from 0 matters
         }
 
         long total = 0;
         for (int s : storage) {
             long d = Math.abs((long) s);
-            long closest = heap.poll();       // belt nearest to 0
+            long closest = heap.remove();       // belt nearest to 0
             total += closest + d;             // pickup leg + delivery leg
-            heap.offer(d);                    // belt now sits at storage[i]
+            heap.add(d);                    // belt now sits at storage[i]
         }
         return total;
     }

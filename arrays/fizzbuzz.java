@@ -10,7 +10,7 @@ class Solution {
                 result.add("Fizz"); 
             } else if (i % 5 == 0){
                 result.add("Buzz"); 
-            } else {
+            } else { 
                String resultNum = Integer.toString(i); 
                result .add(resultNum);
             }

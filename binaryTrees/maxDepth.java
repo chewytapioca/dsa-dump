@@ -1,7 +1,4 @@
 package binaryTrees;
-
-import javax.swing.tree.TreeNode;
-//Leetcode #104 max depth of binary tree 
 // treenode class  
 public class maxDepth {
     class Solution {
